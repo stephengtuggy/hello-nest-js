@@ -9,6 +9,10 @@ updates:
       # Allow both direct and indirect updates for all packages
       - dependency-type: "all"
     open-pull-requests-limit: 3
+    groups:
+      codeql-actions:
+        patterns:
+          - "github/codeql-action/*"
 
   - package-ecosystem: "npm"
     directory: "/"
